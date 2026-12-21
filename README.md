@@ -18,7 +18,7 @@ My work included organizing and classifying evaluation evidence, human validatio
 
 Coverage is not a causal estimate of programme effectiveness. Classifications and abstracts require checking against source reports. The official description identifies the map as a pilot and acknowledges potential inclusion and exclusion errors.
 
-The 919 count refers to the published 2024 SDG-map corpus. An earlier local interface describes a different count; these should not be treated as the same release or denominator without reconciliation. Use the official map for the published release.
+The [June 2025 geographic interface](https://github.com/pkrishnakishore/pkrishnakishore.github.io/blob/7ba46460f0785b01154dfc8417a5ec878d87e40f/UNSWEO/index.html) reports **701 evaluations** and excludes global evaluations without focus countries. The November 2024 SDG map reports **919**. The maps answer different questions. The geographic exclusion alone cannot explain the full difference without a record-level crosswalk. See the [scope comparison](CHANGELOG.md).
 
 This repository is a guide to public outputs, not a reproduction package. It does not deposit the original corpus, complete coding audit trail, or model-validation results.
 
@@ -29,3 +29,7 @@ This repository is a guide to public outputs, not a reproduction package. It doe
 [Research portfolio](https://pkrishnakishore.github.io/) · [Contact](mailto:kp3076@columbia.edu)
 
 UN materials retain their institutional rights and attribution. This personal guide does not imply UN endorsement.
+
+## Citation and reuse
+
+[ORCID](https://orcid.org/0009-0001-3479-3649) · [Citation](CITATION.cff) · [CC BY 4.0 for the original guide](LICENSE)

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this guide when using it. Cite institutional outputs and articles separately."
+title: "United Nations evaluation evidence mapping — personal contribution guide"
+authors:
+  - family-names: Pandalaneni
+    given-names: Krishna Kishore
+    orcid: "https://orcid.org/0009-0001-3479-3649"
+repository-code: "https://github.com/pkrishnakishore/UN-SWEO"
+url: "https://github.com/pkrishnakishore/UN-SWEO"
+license: CC-BY-4.0
+keywords:
+  - evidence-synthesis
+  - public-policy
+  - evidence-mapping
